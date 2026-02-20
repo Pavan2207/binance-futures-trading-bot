@@ -1,0 +1,54 @@
+2026-02-19 21:27:45 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:27:45 - trading_bot.client - INFO - [client.py:122] - Fetching server time
+2026-02-19 21:27:45 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/time
+2026-02-19 21:27:46 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-19 21:27:53 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:27:53 - trading_bot.client - INFO - [client.py:390] - Fetching ticker for: BTCUSDT
+2026-02-19 21:27:53 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-19 21:27:54 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-19 21:28:01 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:28:01 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-19 21:28:01 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-19 21:28:01 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-19 21:28:01 - trading_bot.client - INFO - [client.py:390] - Fetching ticker for: BTCUSDT
+2026-02-19 21:28:01 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-19 21:28:02 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-19 21:28:02 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 66262.8
+2026-02-19 21:28:02 - trading_bot.client - INFO - [client.py:265] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771516682134}
+2026-02-19 21:28:02 - trading_bot.client - INFO - [client.py:71] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-19 21:28:02 - trading_bot.client - INFO - [client.py:85] - API Response Status: 401
+2026-02-19 21:28:02 - trading_bot.client - ERROR - [client.py:112] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771516682134
+2026-02-19 21:28:02 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771516682134
+2026-02-19 21:28:18 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:28:18 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-19 21:28:18 - trading_bot.orders - INFO - [orders.py:185] - Placing LIMIT order: SELL 0.01 ETHUSDT @ 3000.0
+2026-02-19 21:28:18 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-19 21:28:18 - trading_bot.client - INFO - [client.py:265] - Creating order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'timestamp': 1771516698427, 'price': 3000.0, 'timeInForce': 'GTC'}
+2026-02-19 21:28:18 - trading_bot.client - INFO - [client.py:71] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-19 21:28:19 - trading_bot.client - INFO - [client.py:85] - API Response Status: 401
+2026-02-19 21:28:19 - trading_bot.client - ERROR - [client.py:112] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=ETHUSDT&side=SELL&type=LIMIT&quantity=0.01&timestamp=1771516698427&price=3000.0&timeInForce=GTC
+2026-02-19 21:28:19 - trading_bot.orders - ERROR - [orders.py:258] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=ETHUSDT&side=SELL&type=LIMIT&quantity=0.01&timestamp=1771516698427&price=3000.0&timeInForce=GTC
+2026-02-19 21:36:52 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:36:52 - trading_bot.client - INFO - [client.py:132] - Fetching exchange information
+2026-02-19 21:36:52 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/exchangeInfo
+2026-02-19 21:36:52 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-19 21:37:00 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:37:00 - trading_bot.client - INFO - [client.py:174] - Fetching balance for: USDT
+2026-02-19 21:37:00 - trading_bot.client - INFO - [client.py:161] - Fetching account information
+2026-02-19 21:37:00 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/account
+2026-02-19 21:37:00 - trading_bot.client - INFO - [client.py:85] - API Response Status: 404
+2026-02-19 21:37:00 - trading_bot.client - ERROR - [client.py:112] - Request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account
+2026-02-19 21:37:19 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-19 21:37:19 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-19 21:37:19 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.01 INVALID
+2026-02-19 21:37:19 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-19 21:37:19 - trading_bot.client - INFO - [client.py:390] - Fetching ticker for: INVALID
+2026-02-19 21:37:19 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-19 21:37:20 - trading_bot.client - INFO - [client.py:85] - API Response Status: 400
+2026-02-19 21:37:20 - trading_bot.client - ERROR - [client.py:112] - Request failed: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/ticker/price?symbol=INVALID
+2026-02-19 21:37:20 - trading_bot.orders - WARNING - [orders.py:97] - Could not fetch current price: Network Error: Request failed: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/ticker/price?symbol=INVALID
+2026-02-19 21:37:20 - trading_bot.client - INFO - [client.py:265] - Creating order: {'symbol': 'INVALID', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1771517240218}
+2026-02-19 21:37:20 - trading_bot.client - INFO - [client.py:71] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-19 21:37:20 - trading_bot.client - INFO - [client.py:85] - API Response Status: 401
+2026-02-19 21:37:20 - trading_bot.client - ERROR - [client.py:112] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=INVALID&side=BUY&type=MARKET&quantity=0.01&timestamp=1771517240218
+2026-02-19 21:37:20 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=INVALID&side=BUY&type=MARKET&quantity=0.01&timestamp=1771517240218

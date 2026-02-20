@@ -1,0 +1,214 @@
+2026-02-20 11:16:19 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:16:19 - trading_bot.client - INFO - [client.py:174] - Fetching balance for: USDT
+2026-02-20 11:16:19 - trading_bot.client - INFO - [client.py:161] - Fetching account information
+2026-02-20 11:16:19 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:16:19 - trading_bot.client - INFO - [client.py:85] - API Response Status: 404
+2026-02-20 11:16:19 - trading_bot.client - ERROR - [client.py:112] - Request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:16:30 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:16:30 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:16:30 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:390] - Fetching ticker for: BTCUSDT
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-20 11:16:30 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67909.5
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:265] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771566390807}
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:71] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:16:30 - trading_bot.client - INFO - [client.py:85] - API Response Status: 401
+2026-02-20 11:16:30 - trading_bot.client - ERROR - [client.py:112] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566390807
+2026-02-20 11:16:30 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566390807
+2026-02-20 11:17:30 - trading_bot.client - INFO - [client.py:43] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:17:30 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:17:30 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:17:30 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:17:30 - trading_bot.client - INFO - [client.py:390] - Fetching ticker for: BTCUSDT
+2026-02-20 11:17:30 - trading_bot.client - INFO - [client.py:71] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:17:31 - trading_bot.client - INFO - [client.py:85] - API Response Status: 200
+2026-02-20 11:17:31 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67902.3
+2026-02-20 11:17:31 - trading_bot.client - INFO - [client.py:265] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771566451191}
+2026-02-20 11:17:31 - trading_bot.client - INFO - [client.py:71] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:17:31 - trading_bot.client - INFO - [client.py:85] - API Response Status: 401
+2026-02-20 11:17:31 - trading_bot.client - ERROR - [client.py:112] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566451191
+2026-02-20 11:17:31 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566451191
+2026-02-20 11:19:05 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:19:05 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:19:05 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:19:05 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:19:05 - trading_bot.client - INFO - [client.py:424] - Fetching ticker for: BTCUSDT
+2026-02-20 11:19:05 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:19:06 - trading_bot.client - INFO - [client.py:119] - API Response Status: 200
+2026-02-20 11:19:06 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67948.8
+2026-02-20 11:19:06 - trading_bot.client - INFO - [client.py:299] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771566546209}
+2026-02-20 11:19:06 - trading_bot.client - INFO - [client.py:105] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:19:06 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:19:06 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566546209&signature=eb81171a12099142eb65065b9dbaff4da16f7a08c3dc42a2f0fee2adfaefef9b
+2026-02-20 11:19:06 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566546209&signature=eb81171a12099142eb65065b9dbaff4da16f7a08c3dc42a2f0fee2adfaefef9b
+2026-02-20 11:21:33 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:21:33 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:21:33 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:21:33 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:21:33 - trading_bot.client - INFO - [client.py:424] - Fetching ticker for: BTCUSDT
+2026-02-20 11:21:33 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:21:34 - trading_bot.client - INFO - [client.py:119] - API Response Status: 200
+2026-02-20 11:21:34 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67871.1
+2026-02-20 11:21:34 - trading_bot.client - INFO - [client.py:299] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771566694130}
+2026-02-20 11:21:34 - trading_bot.client - INFO - [client.py:105] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:21:34 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:21:34 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566694130&signature=373ac601ed589f1bf4c48d61f5f321ec7c7e2966b8dfe08c1d4636bf0cdff1f1
+2026-02-20 11:21:34 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771566694130&signature=373ac601ed589f1bf4c48d61f5f321ec7c7e2966b8dfe08c1d4636bf0cdff1f1
+2026-02-20 11:21:49 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:21:49 - trading_bot.client - INFO - [client.py:208] - Fetching balance for: USDT
+2026-02-20 11:21:49 - trading_bot.client - INFO - [client.py:195] - Fetching account information
+2026-02-20 11:21:49 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:21:50 - trading_bot.client - INFO - [client.py:119] - API Response Status: 404
+2026-02-20 11:21:50 - trading_bot.client - ERROR - [client.py:146] - Request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:29:50 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:29:50 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:29:50 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:424] - Fetching ticker for: BTCUSDT
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:119] - API Response Status: 200
+2026-02-20 11:29:50 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67755.1
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:299] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771567190775}
+2026-02-20 11:29:50 - trading_bot.client - INFO - [client.py:105] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:29:51 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:29:51 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567190775&signature=7083413f3b2612409478393028dc4b814b2221da64971863b1182cf56755b88d
+2026-02-20 11:29:51 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567190775&signature=7083413f3b2612409478393028dc4b814b2221da64971863b1182cf56755b88d
+2026-02-20 11:30:12 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:30:12 - trading_bot.client - INFO - [client.py:208] - Fetching balance for: USDT
+2026-02-20 11:30:12 - trading_bot.client - INFO - [client.py:195] - Fetching account information
+2026-02-20 11:30:12 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:30:13 - trading_bot.client - INFO - [client.py:119] - API Response Status: 404
+2026-02-20 11:30:13 - trading_bot.client - ERROR - [client.py:146] - Request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:33:40 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:33:40 - trading_bot.client - INFO - [client.py:208] - Fetching balance for: USDT
+2026-02-20 11:33:40 - trading_bot.client - INFO - [client.py:195] - Fetching account information
+2026-02-20 11:33:40 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:33:40 - trading_bot.client - INFO - [client.py:119] - API Response Status: 404
+2026-02-20 11:33:40 - trading_bot.client - ERROR - [client.py:146] - Request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account
+2026-02-20 11:36:17 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:36:17 - trading_bot.client - INFO - [client.py:208] - Fetching balance for: USDT
+2026-02-20 11:36:17 - trading_bot.client - INFO - [client.py:195] - Fetching account information
+2026-02-20 11:36:17 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v2/account
+2026-02-20 11:36:17 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:36:17 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v2/account
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:37:53 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:37:53 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:37:53 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:424] - Fetching ticker for: BTCUSDT
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:119] - API Response Status: 200
+2026-02-20 11:37:53 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67790.1
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:299] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771567673691}
+2026-02-20 11:37:53 - trading_bot.client - INFO - [client.py:105] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:37:54 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:37:54 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567673691&signature=5cb0efa6a01d82361d740533eff251a7f954689766ef7c564abb595661130bcd
+2026-02-20 11:37:54 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567673691&signature=5cb0efa6a01d82361d740533eff251a7f954689766ef7c564abb595661130bcd
+2026-02-20 11:42:13 - trading_bot.client - INFO - [client.py:45] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:42:13 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:42:13 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:42:13 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:42:13 - trading_bot.client - INFO - [client.py:424] - Fetching ticker for: BTCUSDT
+2026-02-20 11:42:13 - trading_bot.client - INFO - [client.py:105] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:42:14 - trading_bot.client - INFO - [client.py:119] - API Response Status: 200
+2026-02-20 11:42:14 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67810.8
+2026-02-20 11:42:14 - trading_bot.client - INFO - [client.py:299] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771567934216}
+2026-02-20 11:42:14 - trading_bot.client - INFO - [client.py:105] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:42:14 - trading_bot.client - INFO - [client.py:119] - API Response Status: 401
+2026-02-20 11:42:14 - trading_bot.client - ERROR - [client.py:146] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567934216&signature=c64be1f2f82115c45071aee27e13160c60f4f9c374e335609d7e04e794d3f217
+2026-02-20 11:42:14 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771567934216&signature=c64be1f2f82115c45071aee27e13160c60f4f9c374e335609d7e04e794d3f217
+2026-02-20 11:45:57 - trading_bot.client - INFO - [client.py:57] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 11:45:57 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:45:57 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:45:57 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:45:57 - trading_bot.client - INFO - [client.py:436] - Fetching ticker for: BTCUSDT
+2026-02-20 11:45:57 - trading_bot.client - INFO - [client.py:117] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 11:45:58 - trading_bot.client - INFO - [client.py:131] - API Response Status: 200
+2026-02-20 11:45:58 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67852.1
+2026-02-20 11:45:58 - trading_bot.client - INFO - [client.py:311] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1771568158336}
+2026-02-20 11:45:58 - trading_bot.client - INFO - [client.py:117] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 11:45:58 - trading_bot.client - INFO - [client.py:131] - API Response Status: 401
+2026-02-20 11:45:58 - trading_bot.client - ERROR - [client.py:158] - Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771568158336&signature=2376605fa96d13286a5886c7aad1d135e73fbdd998946437f8346bb29d94a204
+2026-02-20 11:45:58 - trading_bot.orders - ERROR - [orders.py:149] - Network error: Request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771568158336&signature=2376605fa96d13286a5886c7aad1d135e73fbdd998946437f8346bb29d94a204
+2026-02-20 11:52:36 - trading_bot.client - INFO - [client.py:44] - BinanceClient initialized (testnet=True)
+2026-02-20 11:52:36 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:52:36 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:52:36 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:52:36 - trading_bot.client - INFO - [client.py:320] - Fetching ticker for: BTCUSDT
+2026-02-20 11:52:36 - trading_bot.orders - WARNING - [orders.py:97] - Could not fetch current price: 'Client' object has no attribute 'futures_symbol_ticker_price'
+2026-02-20 11:52:36 - trading_bot.client - INFO - [client.py:221] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 11:52:36 - trading_bot.orders - ERROR - [orders.py:157] - Unexpected error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-20 11:58:33 - trading_bot.client - INFO - [client.py:44] - BinanceClient initialized (testnet=True)
+2026-02-20 11:58:33 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:58:33 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:58:33 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:58:33 - trading_bot.client - INFO - [client.py:320] - Fetching ticker for: BTCUSDT
+2026-02-20 11:58:33 - trading_bot.orders - WARNING - [orders.py:97] - Could not fetch current price: 'Client' object has no attribute 'futures_symbol_ticker_price'
+2026-02-20 11:58:33 - trading_bot.client - INFO - [client.py:221] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 11:58:34 - trading_bot.orders - ERROR - [orders.py:157] - Unexpected error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-20 11:59:29 - trading_bot.client - INFO - [client.py:49] - BinanceClient initialized (testnet=True, URL=https://testnet.binancefuture.com)
+2026-02-20 11:59:29 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:59:29 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 11:59:29 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:59:29 - trading_bot.client - INFO - [client.py:325] - Fetching ticker for: BTCUSDT
+2026-02-20 11:59:30 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 0.0
+2026-02-20 11:59:30 - trading_bot.client - INFO - [client.py:226] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 11:59:30 - trading_bot.client - INFO - [client.py:230] - Order created successfully: orderId=None, status=None
+2026-02-20 11:59:30 - trading_bot.orders - INFO - [orders.py:123] - Market order placed successfully! Order ID: None, Status: None
+2026-02-20 11:59:39 - trading_bot.client - INFO - [client.py:49] - BinanceClient initialized (testnet=True, URL=https://testnet.binancefuture.com)
+2026-02-20 11:59:39 - trading_bot.client - INFO - [client.py:137] - Fetching balance for: USDT
+2026-02-20 11:59:55 - trading_bot.client - INFO - [client.py:49] - BinanceClient initialized (testnet=True, URL=https://testnet.binancefuture.com)
+2026-02-20 11:59:55 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 11:59:55 - trading_bot.orders - INFO - [orders.py:185] - Placing LIMIT order: SELL 0.1 ETHUSDT @ 2500.0
+2026-02-20 11:59:55 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 11:59:55 - trading_bot.client - INFO - [client.py:226] - Creating order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 2500.0, 'timeInForce': 'GTC'}
+2026-02-20 11:59:56 - trading_bot.client - INFO - [client.py:230] - Order created successfully: orderId=None, status=None
+2026-02-20 11:59:56 - trading_bot.orders - INFO - [orders.py:232] - Limit order placed successfully! Order ID: None, Status: None, Price: 2500.0
+2026-02-20 12:03:01 - trading_bot.client - INFO - [client.py:49] - BinanceClient initialized (testnet=True, URL=https://testnet.binancefuture.com)
+2026-02-20 12:03:01 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 12:03:01 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 12:03:01 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 12:03:01 - trading_bot.client - INFO - [client.py:325] - Fetching ticker for: BTCUSDT
+2026-02-20 12:03:02 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 0.0
+2026-02-20 12:03:02 - trading_bot.client - INFO - [client.py:226] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 12:03:02 - trading_bot.client - INFO - [client.py:230] - Order created successfully: orderId=None, status=None
+2026-02-20 12:03:02 - trading_bot.orders - INFO - [orders.py:123] - Market order placed successfully! Order ID: None, Status: None
+2026-02-20 12:03:19 - trading_bot.client - INFO - [client.py:49] - BinanceClient initialized (testnet=True, URL=https://testnet.binancefuture.com)
+2026-02-20 12:03:19 - trading_bot.client - INFO - [client.py:137] - Fetching balance for: USDT
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:47] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 12:04:57 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 12:04:57 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 12:04:57 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:423] - Fetching ticker for: BTCUSDT
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:102] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:116] - API Response Status: 200
+2026-02-20 12:04:57 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67793.9
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:302] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:102] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 12:04:57 - trading_bot.client - INFO - [client.py:116] - API Response Status: 401
+2026-02-20 12:04:57 - trading_bot.client - ERROR - [client.py:143] - HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771569297792&signature=f506d831ddc1ab9b4321eba0c0a81d9a7b7c745992f72b91cfde76eac782cb02
+2026-02-20 12:04:57 - trading_bot.orders - ERROR - [orders.py:149] - Network error: HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771569297792&signature=f506d831ddc1ab9b4321eba0c0a81d9a7b7c745992f72b91cfde76eac782cb02
+2026-02-20 12:06:51 - trading_bot.client - INFO - [client.py:47] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 12:06:51 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 12:06:51 - trading_bot.orders - INFO - [orders.py:73] - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 12:06:51 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 12:06:51 - trading_bot.client - INFO - [client.py:423] - Fetching ticker for: BTCUSDT
+2026-02-20 12:06:51 - trading_bot.client - INFO - [client.py:102] - API Request: GET https://testnet.binancefuture.com/fapi/v1/ticker/price
+2026-02-20 12:06:52 - trading_bot.client - INFO - [client.py:116] - API Response Status: 200
+2026-02-20 12:06:52 - trading_bot.orders - INFO - [orders.py:95] - Current market price for BTCUSDT: 67776.1
+2026-02-20 12:06:52 - trading_bot.client - INFO - [client.py:302] - Creating order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 12:06:52 - trading_bot.client - INFO - [client.py:102] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 12:06:52 - trading_bot.client - INFO - [client.py:116] - API Response Status: 401
+2026-02-20 12:06:52 - trading_bot.client - ERROR - [client.py:143] - HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771569412451&signature=6bf8308d2c96792e399ca2bd6fd80e62f454abf517fba3a595d5c935f8fead92
+2026-02-20 12:06:52 - trading_bot.orders - ERROR - [orders.py:149] - Network error: HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771569412451&signature=6bf8308d2c96792e399ca2bd6fd80e62f454abf517fba3a595d5c935f8fead92
+2026-02-20 12:07:05 - trading_bot.client - INFO - [client.py:47] - BinanceClient initialized with base URL: https://testnet.binancefuture.com
+2026-02-20 12:07:05 - trading_bot.orders - INFO - [orders.py:54] - OrderManager initialized
+2026-02-20 12:07:05 - trading_bot.orders - INFO - [orders.py:185] - Placing LIMIT order: SELL 0.01 ETHUSDT @ 2500.0
+2026-02-20 12:07:05 - trading_bot.validators - INFO - [validators.py:289] - All validations passed
+2026-02-20 12:07:05 - trading_bot.client - INFO - [client.py:302] - Creating order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2500.0, 'timeInForce': 'GTC'}
+2026-02-20 12:07:05 - trading_bot.client - INFO - [client.py:102] - API Request: POST https://testnet.binancefuture.com/fapi/v1/order
+2026-02-20 12:07:06 - trading_bot.client - INFO - [client.py:116] - API Response Status: 401
+2026-02-20 12:07:06 - trading_bot.client - ERROR - [client.py:143] - HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=ETHUSDT&side=SELL&type=LIMIT&quantity=0.01&price=2500.0&timeInForce=GTC&timestamp=1771569425738&signature=a8ed40ad301c123cf6cb54c1f27831e6fc6218db62dfd3cb2d4f9ad94c8fbc23
+2026-02-20 12:07:06 - trading_bot.orders - ERROR - [orders.py:258] - Network error: HTTP error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=ETHUSDT&side=SELL&type=LIMIT&quantity=0.01&price=2500.0&timeInForce=GTC&timestamp=1771569425738&signature=a8ed40ad301c123cf6cb54c1f27831e6fc6218db62dfd3cb2d4f9ad94c8fbc23
